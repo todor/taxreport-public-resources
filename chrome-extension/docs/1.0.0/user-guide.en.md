@@ -59,6 +59,8 @@ You can use a file from any producer that follows the [JSON format](json-format.
 
 Screenshots illustrate the extension interface with sample data. The actions described are available in both the side panel and the popup.
 
+To open the guide from the extension, select **„Ръководство“** (User guide) next to the version number at the bottom of the side panel or popup. The guide for your installed version opens in a new tab while any ongoing processing continues. The link is available even before you load a file or connect to a declaration.
+
 ### Get the file and open your declaration
 
 In the program or service that prepared your tax data, download a **JSON export for the taxreport.bg extension** and save it on your computer. The filename may vary; check its stated purpose and the `.json` file extension.
@@ -69,7 +71,7 @@ Sign in to the NRA portal as usual. Select the taxpayer and open their **initial
 
 Open taxreport.bg from Chrome’s Extensions menu and select **„Свържи този таб“** (Connect this tab). The message **„Свързан с декларацията за 2025 г.“** (Connected to the declaration for 2025) shows the year read from the form. Also check the taxpayer’s name in NRA: only you can establish whether the file belongs to that person.
 
-<img src="../images/first-use-9856ab394b4a06dd7fb3df32a5c0f3abefcf72e0d79a7612253f85f820870281.png" width="486" alt="taxreport.bg initial screen with the „Свържи този таб“ (Connect this tab) button">
+<img src="../images/first-use-f3e900371b399ab7ce080ee09ac2fd7c543026f6aea88ad2b3e579dff25c106e.png" width="486" alt="taxreport.bg initial screen with the „Свържи този таб“ (Connect this tab) button">
 
 *Open the correct declaration in NRA, then select „Свържи този таб“ to connect it.*
 
@@ -79,7 +81,7 @@ Select **„Избери файл“** (Choose file) and open the prepared file.
 
 Once the file loads, the extension lists the appendices it contains data for. **Loading the file does not change anything in NRA.**
 
-<img src="../images/loaded-connected-b2b261615e05f3f393a682bf0c309c813ec55c9034f1d54dcf4ef28c9bcc557b.png" width="486" alt="Loaded file in taxreport.bg with Appendix 8 expanded and controls for working with its data">
+<img src="../images/loaded-connected-ac86a9c1da75553cf8750cad513c60d9a160524cb07d8808ecaa11ff7f2c13af.png" width="486" alt="Loaded file in taxreport.bg with Appendix 8 expanded and controls for working with its data">
 
 *Each appendix in the file is listed separately. Expand it to see its actions; Appendix 8 is expanded here.*
 
@@ -106,7 +108,7 @@ To report successful confirmation, the extension waits for NRA’s successful re
 
 When the status is **„Променено ръчно“** (Changed manually), standalone **„Потвърди“** first asks **„Потвърди променените данни?“** (Confirm the changed data?). Continuing saves the values currently in NRA, including any that differ from the file.
 
-<img src="../images/bulk-menu-eaebbbc58c83e0b0e8a5395753d5b18abe3f219c7f74798c2943862cb4420881.png" width="486" alt="„Други общи действия“ (Other bulk actions) menu for appendices in the file">
+<img src="../images/bulk-menu-20c26f0f852214e577459d6e92e1f3b8d932c0bc899cce97fd1143cb9d849d7d.png" width="486" alt="„Други общи действия“ (Other bulk actions) menu for appendices in the file">
 
 *Bulk actions process the appendices with data in the file one after another.*
 
@@ -141,7 +143,7 @@ If the table matches the file exactly, the extension neither asks a question nor
 
 To avoid answering separately for each table, select **„Използвай този избор и за останалите таблици“** (Use this choice for the remaining tables). Your choice lasts until this action ends, including in other appendices during a bulk action. You choose again for the next action. Individual fields have their own separate choice.
 
-<img src="../images/table-conflict-75568df41179c8d12c82ed29ebdcb1a70b9b4894ce4bdd774f5dc38eb60f00c6.png" width="486" alt="Table-row choices: Add only missing, Add all or Replace rows">
+<img src="../images/table-conflict-985bc919025bc7f762be1e8b35d2c453ae9b446a244d930a4549bda424dc6f0d.png" width="486" alt="Table-row choices: Add only missing, Add all or Replace rows">
 
 *Choose whether to add to the existing rows or replace the entire table.*
 
@@ -149,7 +151,7 @@ To avoid answering separately for each table, select **„Използвай т�
 
 When an individual field differs, **„Запази текущата“** (Keep current) leaves its NRA value in place. **„Използвай от файла“** (Use from file) replaces it with the imported value. **„Отказ“** stops the action. If you ask the extension to remember this choice, it applies only to the remaining individual fields with different values during that action.
 
-<img src="../images/scalar-conflict-04db329715ee8fa4793b51e95fd6b29b9c4f7fa2f53ce25ffb2c9eb05c6f032d.png" width="486" alt="Individual-field dialog with Keep current and Use from file choices">
+<img src="../images/scalar-conflict-8bfb33a8cac11ccd081fa1e8b3a4a9ed1fa584b2265d67ae78e6e6d3f1fa8a15.png" width="486" alt="Individual-field dialog with Keep current and Use from file choices">
 
 *Keep the current NRA value or use the value from the file.*
 
@@ -183,7 +185,7 @@ If you continue, the extension clears all editable data in the first listed appe
 
 If you stop the action or it fails, earlier appendices may already be saved and the current one may be partly changed. There is no automatic return to the previous data.
 
-<img src="../images/replace-warning-8045c85a05943b3d3c4011969cc75cd733445a32b5c915982537e783c1e69de8.png" width="486" alt="Warning before clearing and replacing data in the listed appendices">
+<img src="../images/replace-warning-e15948e9b11086c7f5ef5635dbf380d471994874d8444907c860d0532637df29.png" width="486" alt="Warning before clearing and replacing data in the listed appendices">
 
 *Full replacement removes data absent from the file, then saves the result.*
 
@@ -231,7 +233,7 @@ Partial filling is not always an error. You may have chosen to fill just one tab
 
 You can also confirm directly in NRA. If you have already used the extension to work on that appendix, it may detect the save and update the status. If you have not, confirming in NRA does not change its status from **„За попълване“** to **„Потвърдено“**.
 
-<img src="../images/completed-06cba0f044f9ea9a8117e7e078deaa72f8a2c7d9d70238fa3c582e3eee01b12b.png" width="486" alt="Appendix showing „Потвърдено“ (Confirmed) status">
+<img src="../images/completed-c0f7450e40034e000ecfb85a5cee90cf6ee5bf644f35e1f42ac9d875180b5823.png" width="486" alt="Appendix showing „Потвърдено“ (Confirmed) status">
 
 *„Потвърдено“ (Confirmed) records a successful NRA save. Review the saved contents and the whole tax return.*
 
@@ -241,7 +243,7 @@ The bottom of the extension shows the appendix being processed and progress by r
 
 Progress shows how far the current action has reached, rather than its final outcome. Once it ends, read the success, error or interruption message alongside the appendix status. An earlier successful step does not mean every later step finished.
 
-<img src="../images/running-08c7ba42475944f2f5dcca084c5a0ff6a539e88610d4be4d265637673f634158.png" width="486" alt="Action in progress with a row count and „Стоп“ (Stop) button">
+<img src="../images/running-79f2970645a702df73b6faaee0fcc1c530edcd940f5438826318915e60083486.png" width="486" alt="Action in progress with a row count and „Стоп“ (Stop) button">
 
 *Follow progress while an action runs, or request a stop.*
 
