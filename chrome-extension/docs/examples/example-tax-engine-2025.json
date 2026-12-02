@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "taxYear": 2025,
+  "appendices": {
+    "5": {
+      "table2": {
+        "rows": [
+          {
+            "incomeCode": "508",
+            "saleValue": 389059.67,
+            "acquisitionValue": 390120.09,
+            "profit": 17956.56,
+            "loss": 19016.97
+          }
+        ]
+      }
+    },
+    "6": {
+      "part1": {
+        "otherPayerIncome": {
+          "603": 46.46
+        }
+      }
+    },
+    "8": {
+      "stocks": {
+        "rows": [
+          {
+            "country": "DE",
+            "quantity": 49.2652,
+            "acquisitionDate": "2025-12-31",
+            "acquisitionCostNative": 4329.01,
+            "acquisitionCost": 8466.81
+          },
+          {
+            "country": "IE",
+            "quantity": 899.0633,
+            "acquisitionDate": "2025-12-31",
+            "acquisitionCostNative": 4596.61,
+            "acquisitionCost": 8990.19
+          },
+          {
+            "country": "LU",
+            "quantity": 103.6549,
+            "acquisitionDate": "2025-12-31",
+            "acquisitionCostNative": 15327.65,
+            "acquisitionCost": 29978.28
+          }
+        ]
+      },
+      "dividends": {
+        "rows": [
+          {
+            "payerName": "BROADCOM INC",
+            "country": "US",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 8.85,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 0.88,
+            "allowableTaxCredit": 0.44,
+            "recognizedTaxCredit": 0.44,
+            "taxDue": 0
+          },
+          {
+            "payerName": "BWX TECHNOLOGIES INC",
+            "country": "US",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 5.04,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 0.5,
+            "allowableTaxCredit": 0.25,
+            "recognizedTaxCredit": 0.25,
+            "taxDue": 0
+          },
+          {
+            "payerName": "GE VERNOVA INC",
+            "country": "US",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 2.09,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 0.22,
+            "allowableTaxCredit": 0.1,
+            "recognizedTaxCredit": 0.1,
+            "taxDue": 0
+          },
+          {
+            "payerName": "ISHARES USD TRES 20PLUS YR",
+            "country": "IE",
+            "incomeCode": "8141",
+            "taxMethod": "3",
+            "grossIncome": 95.88,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 0,
+            "allowableTaxCredit": 0,
+            "recognizedTaxCredit": 0,
+            "taxDue": 4.79
+          },
+          {
+            "payerName": "MILLICOM INTL CELLULAR S.A.",
+            "country": "LU",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 191.85,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 28.78,
+            "allowableTaxCredit": 9.59,
+            "recognizedTaxCredit": 9.59,
+            "taxDue": 0
+          },
+          {
+            "payerName": "NEWMONT CORP",
+            "country": "US",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 15.02,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 1.5,
+            "allowableTaxCredit": 0.75,
+            "recognizedTaxCredit": 0.75,
+            "taxDue": 0
+          },
+          {
+            "payerName": "TAPESTRY INC",
+            "country": "US",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 16.71,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 1.67,
+            "allowableTaxCredit": 0.84,
+            "recognizedTaxCredit": 0.84,
+            "taxDue": 0
+          },
+          {
+            "payerName": "VISTRA CORP",
+            "country": "US",
+            "incomeCode": "8141",
+            "taxMethod": "1",
+            "grossIncome": 5.64,
+            "acquisitionCost": null,
+            "foreignTaxPaid": 0.57,
+            "allowableTaxCredit": 0.28,
+            "recognizedTaxCredit": 0.28,
+            "taxDue": 0
+          }
+        ]
+      }
+    },
+    "9": {
+      "part2": {
+        "rows": [
+          {
+            "country": "IE",
+            "incomeCode": "603",
+            "grossIncome": 19.95,
+            "statutoryExpenses": 0,
+            "socialContributions": 0,
+            "taxBase": 19.95,
+            "foreignTaxPaid": 4,
+            "allowableTaxCredit": 1,
+            "recognizedTaxCredit": 1,
+            "documentReference": null
+          }
+        ]
+      }
+    },
+    "13": {
+      "table2": {
+        "5081": {
+          "grossIncome": 18237.93,
+          "acquisitionCost": 19087.35
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "errorCount": 0,
+    "manualReviewCount": 0,
+    "warningCount": 0
+  }
+}

@@ -18,6 +18,15 @@ Resources for the taxreport.bg browser extension, which assists users with compl
 | [privacy.en.md](chrome-extension/privacy.en.md) | Privacy policy — English |
 | [privacy.bg.md](chrome-extension/privacy.bg.md) | Privacy policy — Bulgarian |
 
+#### Extension documentation — version 1.0.0
+
+For new Article 50 declarations for tax year 2025 and JSON format v1:
+
+| Language | User guide | JSON format reference |
+|---|---|---|
+| Български | [Ръководство 1.0.0](chrome-extension/docs/1.0.0/user-guide.bg.md) | [JSON v1 — разширение 1.0.0](chrome-extension/docs/1.0.0/json-format.bg.md) |
+| English | [User guide 1.0.0](chrome-extension/docs/1.0.0/user-guide.en.md) | [JSON v1 — extension 1.0.0](chrome-extension/docs/1.0.0/json-format.en.md) |
+
 #### Remote release policy
 
 The extension periodically retrieves its remote policy to determine whether it can connect to the NRA portal.
