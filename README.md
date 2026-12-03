@@ -1,6 +1,6 @@
 # taxreport.bg — Public Resources
 
-Public configuration files and legal documents for taxreport.bg products.
+Public documentation, configuration files and legal documents for taxreport.bg products.
 
 This repository hosts resources that must be publicly accessible without exposing the private application source code.
 
@@ -12,6 +12,8 @@ Resources for the taxreport.bg browser extension, which assists users with compl
 
 | File | Description |
 |---|---|
+| [CHANGELOG.bg.md](chrome-extension/CHANGELOG.bg.md) | Release history — Bulgarian |
+| [CHANGELOG.en.md](chrome-extension/CHANGELOG.en.md) | Release history — English |
 | [policy.json](chrome-extension/policy.json) | Remote release and access policy |
 | [license.en.md](chrome-extension/license.en.md) | Software license — English |
 | [license.bg.md](chrome-extension/license.bg.md) | Software license — Bulgarian |
@@ -63,7 +65,7 @@ Changes to legal documents should be reviewed and synchronized with their corres
 
 ## Repository scope
 
-This repository contains publicly accessible configuration and legal documents. It does not contain the application source code.
+This repository contains publicly accessible documentation, configuration and legal documents. It does not contain the application source code.
 
 Access to this repository does not grant permission to use, modify, or redistribute proprietary taxreport.bg software beyond the rights expressly granted by its applicable license.
 
